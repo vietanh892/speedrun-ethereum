@@ -1,0 +1,48 @@
+﻿# Challenge 6 is intentionally excluded from this repository
+/Challenge 6/
+
+# Dependencies, package caches, and generated package-manager files
+**/node_modules/
+**/.yarn/cache/
+**/.pnp.*
+
+# Build outputs, test output, caches, and generated artifacts
+**/.next/
+**/dist/
+**/build/
+**/artifacts/
+**/cache/
+**/coverage/
+**/typechain-types/
+**/out/
+**/tmp/
+**/temp/
+
+# Local environment and credentials
+**/.env
+**/.env.*
+!**/.env.example
+!**/.env.sample
+**/*secret*
+**/*credential*
+**/*.pem
+**/*.key
+**/*.p12
+**/*.keystore
+
+# Local tool state and editor configuration
+**/.vercel/
+**/.claude/settings.local.json
+**/.cursor/mcp.json
+**/.mcp.json
+**/opencode.json
+**/.idea/
+**/.vscode/
+
+# Logs and temporary files
+**/*.log
+**/*.tmp
+**/*.swp
+**/*.bak
+.DS_Store
+Thumbs.db
